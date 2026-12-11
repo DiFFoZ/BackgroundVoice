@@ -8,8 +8,8 @@ Keeps voice chat capturing while Barotrauma is in the background, so you can kee
 
 ## Recommendations
 
-- [Voice Toggle](https://steamcommunity.com/sharedfiles/filedetails/?id=3838264932) — Adds voice mute and a radio toggle, and shows a mic icon so you can see whether you are muted or in local/radio mode.
-- [Clear Voice Chat](https://steamcommunity.com/sharedfiles/filedetails/?id=3833373011) — Increases the bitrate of voice chat.
+- [Voice Toggle](https://steamcommunity.com/sharedfiles/filedetails/?id=3838264932) - Adds voice mute and a radio toggle, and shows a mic icon so you can see whether you are muted or in local/radio mode.
+- [Clear Voice Chat](https://steamcommunity.com/sharedfiles/filedetails/?id=3833373011) - Increases the bitrate of voice chat.
 
 ## Credits
 
