@@ -1,4 +1,4 @@
 ﻿<?xml version="1.0" encoding="UTF-8" ?>
-<ContentPackage name="%ModDisplayName%" modversion="%Version%">
+<ContentPackage name="%ModDisplayName%" modversion="%Version%" steamworkshopid="3854225690">
   <PluginInfo file="%ModDir%/PluginInfo.xml" />
 </ContentPackage>
