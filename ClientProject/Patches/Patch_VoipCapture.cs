@@ -23,6 +23,6 @@ internal static class Patch_VoipCapture
 
     public static bool CaptureAllowed()
     {
-        return true;
+        return BackgroundVoicePlugin.Instance != null;
     }
 }

@@ -1,10 +1,11 @@
 ﻿using BackgroundVoice.Patches;
+using Barotrauma.Networking;
 using Barotrauma.Plugins;
 using Microsoft.Xna.Framework;
 
 namespace BackgroundVoice;
 
-public partial class BackgroundVoicePlugin : IBarotraumaPlugin
+public class BackgroundVoicePlugin : IBarotraumaPlugin
 {
     public static BackgroundVoicePlugin Instance { get; private set; } = null!;
 
@@ -31,6 +32,9 @@ public partial class BackgroundVoicePlugin : IBarotraumaPlugin
     public void Dispose()
     {
         Instance = null!;
+
+        // stop voice capture thread to make monomod to unpatch the method
+        VoipCapture.Instance?.Dispose();
 
         DebugConsole.NewMessage("Plugin unloaded", Color.Red);
     }
