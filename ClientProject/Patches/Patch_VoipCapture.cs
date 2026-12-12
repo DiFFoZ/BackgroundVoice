@@ -23,9 +23,6 @@ internal static class Patch_VoipCapture
 
     public static bool CaptureAllowed()
     {
-        // can throw error when mod is currently disposing
-        var enabled = BackgroundVoicePlugin.Instance?.Enabled ?? false;
-
-        return enabled || GameMain.WindowActive;
+        return true;
     }
 }
